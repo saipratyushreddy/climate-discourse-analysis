@@ -19,6 +19,43 @@ Identifies dominant communication frames, sentiment patterns, and engagement dri
 
 ---
 
+## Visualizations
+
+### 01 — Frame Distribution
+![Frame Distribution](visualizations/01_frame_distribution.png)
+
+Horizontal bar chart showing the percentage of posts assigned to each of the 7 communication frames plus Unclear. Solutions (18.3%) and Science (17.9%) dominate, while Skepticism (0.6%) is rare but high-impact.
+
+---
+
+### 02 — Sentiment by Subreddit
+![Sentiment by Subreddit](visualizations/02_sentiment_by_source.png)
+
+Grouped bar chart comparing the proportion of positive, neutral, and negative posts across the top 6 subreddits. r/climateskeptics skews strongly negative; r/sustainability and r/RenewableEnergy lean positive.
+
+---
+
+### 03 — Engagement by Frame
+![Engagement by Frame](visualizations/03_engagement_by_frame.png)
+
+Bar chart with ±1 SD error bars showing mean engagement (upvotes + comments / 2) per frame. Skepticism posts generate the highest average engagement despite being rare, consistent with controversy-driven interaction effects.
+
+---
+
+### 04 — Frame × Sentiment Heatmap
+![Heatmap](visualizations/04_frame_sentiment_heatmap.png)
+
+Heatmap of mean engagement scores at the intersection of each frame and sentiment label. Negative Skepticism posts are the highest-engagement cell, while Positive Personal posts are the lowest.
+
+---
+
+### 05 — Engagement by Subreddit
+![Engagement by Subreddit](visualizations/05_engagement_by_subreddit.png)
+
+Bar chart of mean engagement per subreddit. r/science dominates with a mean score of ~1,275, reflecting its large subscriber base and upvote culture. r/collapse and r/climateskeptics also outperform topic-specific communities.
+
+---
+
 ## Project Structure
 
 ```
@@ -106,7 +143,7 @@ One-way ANOVA to test whether frames differ significantly in engagement.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/climate-discourse-analysis.git
+git clone https://github.com/saipratyushreddy/climate-discourse-analysis.git
 cd climate-discourse-analysis
 
 # Create and activate virtual environment
@@ -174,14 +211,6 @@ After running the full pipeline:
 
 - Python 3.8+
 - See `requirements.txt` for full package list
-
----
-
-## Author
-
-**Sai Pratyush Reddy Kasara**  
-Graduate Research Assistant Applicant  
-University of Nebraska–Lincoln
 
 ---
 
