@@ -1,0 +1,50 @@
+=== Engagement by Frame ===
+                  mean  median       std  count
+primary_frame                                  
+Skepticism     1174.79   51.00  2823.792      7
+Science         631.01   65.50  1512.944    215
+Personal        347.84  137.75   560.049     22
+Blame           246.45   46.25   854.225     38
+Urgency         240.58   53.00   526.594     79
+Unclear         185.27   30.50   564.627    544
+Economic        129.11   27.00   226.196     75
+Solutions       116.59   61.50   196.605    220
+
+ANOVA: F=9.735, p=0.0 (not significant at α=0.05)
+
+=== Engagement by Sentiment ===
+                   mean  median      std  count
+sentiment_label                                
+NEG              315.94    49.5  915.893    452
+POS              282.03    40.5  921.704    478
+NEUTRAL          142.29    43.0  354.626    270
+
+=== Engagement by Source/Subreddit ===
+                    mean  median       std  count
+source                                           
+science          1275.26  320.25  1985.394    150
+collapse          283.92  136.00   366.292    150
+environment       138.12   28.25   290.327    150
+RenewableEnergy   107.73   84.50    85.125    150
+ClimateChange     100.58   34.25   204.219    150
+sustainability     93.80   30.75   223.490    150
+climate            81.50   10.25   211.922    150
+climateskeptics    25.98   18.00    27.381    150
+
+=== Mean Engagement: Frame × Sentiment ===
+sentiment_label      NEG  NEUTRAL     POS
+primary_frame                            
+Blame             104.96    77.92  412.67
+Economic          139.76    75.08  126.07
+Personal          395.14   116.88  401.73
+Science           622.55   201.02  793.53
+Skepticism       1641.80     4.50   10.00
+Solutions          80.18    99.68  140.36
+Unclear           277.53   131.81  143.82
+Urgency           213.80  3424.00  114.27
+
+=== Key Findings ===
+Highest engagement frame    : Skepticism
+Highest engagement sentiment: NEG
+Total posts analysed        : 1,200
+Mean engagement (all posts) : 263.36

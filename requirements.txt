@@ -1,0 +1,20 @@
+# Data collection
+praw==7.8.1              # Reddit API wrapper (optional — project uses public JSON API)
+python-dotenv==1.2.2     # Load credentials from .env file
+
+# Data handling
+pandas==3.0.3
+numpy==2.4.4
+
+# Natural language processing
+nltk==3.9.4              # VADER sentiment analysis
+
+# Visualisation
+matplotlib==3.10.9
+seaborn==0.13.2
+
+# Statistical analysis
+scipy==1.17.1
+
+# Notebooks
+jupyter==1.1.1
